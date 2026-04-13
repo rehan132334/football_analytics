@@ -1,0 +1,14 @@
+Injury,Predicted_Frequency_%,Std_Dev,Min_%,Max_%
+Muscle injury,11.87,0.0,11.87,11.87
+Achilles tendon problems,11.33,0.0,11.33,11.33
+Stomach flu,6.73,0.0,6.73,6.73
+Adductor pain,6.73,0.0,6.73,6.73
+Corona virus,6.73,0.0,6.73,6.73
+Back injury,6.67,0.0,6.67,6.67
+Adductor tear,6.67,0.0,6.67,6.67
+Meniscus tear,6.67,0.0,6.67,6.67
+Cruciate ligament tear,6.67,0.0,6.67,6.67
+Hamstring injury,6.67,0.0,6.67,6.67
+Sciatica problems,6.67,0.0,6.67,6.67
+Inflammation of pubic bone,6.67,0.0,6.67,6.67
+Stomach problems,6.67,0.0,6.67,6.67
